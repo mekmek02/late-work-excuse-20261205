@@ -1,15 +1,15 @@
 """Write the late-for-work excuse to /output/entry.txt.
 
-One tight line said straight-faced at the office door: a neighbour's
-goat blocks the hallway and only moves for a banana toll. No traffic,
-alarm clock or flat tyre. Offline and deterministic.
+One tight line said straight-faced at the office door: a Roomba holds
+its owner hostage in the kitchen and is bought off with a promotion.
+No traffic, alarm clock or flat tyre. Offline and deterministic.
 """
 
 import os
 
 ENTRY = (
-    "Sorry I'm late — my neighbor's goat blocked my hallway "
-    "and wouldn't budge until I paid the toll: one banana."
+    "Sorry I'm late: my Roomba held me hostage in the kitchen "
+    "until I promoted it to head of security."
 )
 
 
